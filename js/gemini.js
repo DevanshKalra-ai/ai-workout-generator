@@ -3,7 +3,7 @@
  */
 
 const GeminiAPI = (() => {
-  const API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
+  const API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent';
 
   function getApiKey() {
     return localStorage.getItem('gemini_api_key') || '';
